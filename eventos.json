@@ -1,5 +1,20 @@
 [
   {
+    "title": "Frida: The Making of an Icon",
+    "type": "temporada",
+    "date": "2024-01-01",
+    "endDate": "2027-01-03",
+    "dateLabel": "Hasta el 3 de enero de 2027",
+    "venue": "Tate Modern",
+    "city": "Londres",
+    "region": "Inglaterra",
+    "price": "Gratis para miembros",
+    "link": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
+    "description": "Exhibición en Tate Modern. Se excluye cualquier vínculo con Venezuela ya que la artista es mexicana y el texto no menciona ninguna conexión específica con dicho país.",
+    "category": "Artes Plásticas",
+    "source": "Tate Modern"
+  },
+  {
     "title": "Jack Ryan series co-creator responds to viral clip that 'predicted' US intervention in Venezuela",
     "type": "temporada",
     "date": "2026-01-01",
