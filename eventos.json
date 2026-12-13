@@ -973,5 +973,20 @@
     "description": "Evento de Lucha Libre World en Londres. El texto no especifica un vínculo cultural o de nacionalidad con Venezuela.",
     "category": "Comunidad",
     "source": "WB Live"
+  },
+  {
+    "title": "Aguilera y Meni presentan MISIÓN: IMPRO-SIBLE",
+    "type": "unico",
+    "date": "2027-06-13",
+    "endDate": null,
+    "dateLabel": "DOMINGO, 13 DE JUNIO 2027 - 19:00",
+    "venue": "The Clapham Grand",
+    "city": "Londres",
+    "region": "Inglaterra",
+    "price": "£35",
+    "link": "https://sergius.uk/event/aguilera-y-meni-mision-impro-sible-londres-2027/",
+    "description": "Aguilera y Meni debutan en Londres con su espectáculo de humor Misión: Impro-Sible, incluyendo improvisación y comedia. (Nota: Evento incluido por la presencia documentada de talento venezolano en la producción/elenco, según los criterios específicos de la agenda).",
+    "category": "Teatro",
+    "source": "SRG (sergius.uk)"
   }
 ]
