@@ -1018,5 +1018,50 @@
     "description": "Festival cultural centrado en la tradicional celebración venezolana de San Juan Bautista.",
     "category": "Comunidad",
     "source": "Events List"
+  },
+  {
+    "title": "Women's World Cup 2027: Italy v Venezuela / South Africa (Camden)",
+    "type": "unico",
+    "date": "2027-06-26",
+    "endDate": null,
+    "dateLabel": "VIERNES, 26 DE JUNIO 2027 - 15:30",
+    "venue": "BOXPARK Camden",
+    "city": "Londres",
+    "region": "Inglaterra",
+    "price": "Entrada Libre",
+    "link": "https://eventslist.co.uk/london/events/women-s-world-cup-2027-italy-v-venezuela-south-africa-camden-2027-06-26",
+    "description": "Transmisión en directo del partido de la selección de fútbol de Venezuela en la Copa Mundial Femenina.",
+    "category": "Deportes",
+    "source": "Events List"
+  },
+  {
+    "title": "Women's World Cup 2027: Italy v Venezuela / South Africa (Croydon)",
+    "type": "unico",
+    "date": "2027-06-26",
+    "endDate": null,
+    "dateLabel": "VIERNES, 26 DE JUNIO 2027 - 15:30",
+    "venue": "BOXPARK Croydon",
+    "city": "Londres",
+    "region": "Inglaterra",
+    "price": "Entrada Libre",
+    "link": "https://eventslist.co.uk/london/events/women-s-world-cup-2027-italy-v-venezuela-south-africa-croydon-2027-06-26",
+    "description": "Transmisión en directo del partido de la selección de fútbol de Venezuela en la Copa Mundial Femenina.",
+    "category": "Deportes",
+    "source": "Events List"
+  },
+  {
+    "title": "Women's World Cup 2027: Italy v Venezuela / South Africa (Shoreditch)",
+    "type": "unico",
+    "date": "2027-06-26",
+    "endDate": null,
+    "dateLabel": "VIERNES, 26 DE JUNIO 2027 - 15:30",
+    "venue": "Boxpark Shoreditch",
+    "city": "Londres",
+    "region": "Inglaterra",
+    "price": "Entrada Libre",
+    "link": "https://eventslist.co.uk/london/events/women-s-world-cup-2027-italy-v-venezuela-south-africa-shoreditch-2027-06-26",
+    "description": "Transmisión en directo del partido de la selección de fútbol de Venezuela en la Copa Mundial Femenina.",
+    "category": "Deportes",
+    "source": "Events List"
   }
 ]
